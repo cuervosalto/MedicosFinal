@@ -1,0 +1,16 @@
+C:\Users\Cuerv\OneDrive\Desktop\Facultadd\Programacion III\MedicosApp\MedicosApp\bin\Debug\MedicosApp.exe.config
+C:\Users\Cuerv\OneDrive\Desktop\Facultadd\Programacion III\MedicosApp\MedicosApp\bin\Debug\MedicosApp.exe
+C:\Users\Cuerv\OneDrive\Desktop\Facultadd\Programacion III\MedicosApp\MedicosApp\bin\Debug\MedicosApp.pdb
+C:\Users\Cuerv\OneDrive\Desktop\Facultadd\Programacion III\MedicosApp\MedicosApp\bin\Debug\Newtonsoft.Json.dll
+C:\Users\Cuerv\OneDrive\Desktop\Facultadd\Programacion III\MedicosApp\MedicosApp\bin\Debug\Newtonsoft.Json.xml
+C:\Users\Cuerv\OneDrive\Desktop\Facultadd\Programacion III\MedicosApp\MedicosApp\obj\Debug\MedicosApp.csproj.AssemblyReference.cache
+C:\Users\Cuerv\OneDrive\Desktop\Facultadd\Programacion III\MedicosApp\MedicosApp\obj\Debug\MedicosApp.Properties.Resources.resources
+C:\Users\Cuerv\OneDrive\Desktop\Facultadd\Programacion III\MedicosApp\MedicosApp\obj\Debug\MedicosApp.csproj.GenerateResource.cache
+C:\Users\Cuerv\OneDrive\Desktop\Facultadd\Programacion III\MedicosApp\MedicosApp\obj\Debug\MedicosApp.csproj.CoreCompileInputs.cache
+C:\Users\Cuerv\OneDrive\Desktop\Facultadd\Programacion III\MedicosApp\MedicosApp\obj\Debug\MedicosApp.csproj.Up2Date
+C:\Users\Cuerv\OneDrive\Desktop\Facultadd\Programacion III\MedicosApp\MedicosApp\obj\Debug\MedicosApp.exe
+C:\Users\Cuerv\OneDrive\Desktop\Facultadd\Programacion III\MedicosApp\MedicosApp\obj\Debug\MedicosApp.pdb
+C:\Users\Cuerv\OneDrive\Desktop\Facultadd\Programacion III\MedicosApp\MedicosApp\obj\Debug\MedicosApp.exe.config
+C:\Users\Cuerv\OneDrive\Desktop\Facultadd\Programacion III\MedicosApp\MedicosApp\obj\Debug\MedicosApp.FormAlta.resources
+C:\Users\Cuerv\OneDrive\Desktop\Facultadd\Programacion III\MedicosApp\MedicosApp\obj\Debug\MedicosApp.FormListado.resources
+C:\Users\Cuerv\OneDrive\Desktop\Facultadd\Programacion III\MedicosApp\MedicosApp\obj\Debug\MedicosApp.FormEditar.resources

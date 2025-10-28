@@ -1,0 +1,104 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Cuerv\\OneDrive\\Desktop\\Facultadd\\Programacion III\\MedicosApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{488BB5E5-C23E-4D06-969D-8010587644F2}|MedicosApp\\MedicosApp.csproj|c:\\users\\cuerv\\onedrive\\desktop\\facultadd\\programacion iii\\medicosapp\\medicosapp\\formalta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{488BB5E5-C23E-4D06-969D-8010587644F2}|MedicosApp\\MedicosApp.csproj|solutionrelative:medicosapp\\formalta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{488BB5E5-C23E-4D06-969D-8010587644F2}|MedicosApp\\MedicosApp.csproj|c:\\users\\cuerv\\onedrive\\desktop\\facultadd\\programacion iii\\medicosapp\\medicosapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{488BB5E5-C23E-4D06-969D-8010587644F2}|MedicosApp\\MedicosApp.csproj|solutionrelative:medicosapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{488BB5E5-C23E-4D06-969D-8010587644F2}|MedicosApp\\MedicosApp.csproj|c:\\users\\cuerv\\onedrive\\desktop\\facultadd\\programacion iii\\medicosapp\\medicosapp\\medico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{488BB5E5-C23E-4D06-969D-8010587644F2}|MedicosApp\\MedicosApp.csproj|solutionrelative:medicosapp\\medico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{488BB5E5-C23E-4D06-969D-8010587644F2}|MedicosApp\\MedicosApp.csproj|c:\\users\\cuerv\\onedrive\\desktop\\facultadd\\programacion iii\\medicosapp\\medicosapp\\formad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{488BB5E5-C23E-4D06-969D-8010587644F2}|MedicosApp\\MedicosApp.csproj|solutionrelative:medicosapp\\formad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{488BB5E5-C23E-4D06-969D-8010587644F2}|MedicosApp\\MedicosApp.csproj|c:\\users\\cuerv\\onedrive\\desktop\\facultadd\\programacion iii\\medicosapp\\medicosapp\\formad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{488BB5E5-C23E-4D06-969D-8010587644F2}|MedicosApp\\MedicosApp.csproj|solutionrelative:medicosapp\\formad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Cuerv\\OneDrive\\Desktop\\Facultadd\\Programacion III\\MedicosApp\\MedicosApp\\Program.cs",
+              "RelativeDocumentMoniker": "MedicosApp\\Program.cs",
+              "ToolTip": "C:\\Users\\Cuerv\\OneDrive\\Desktop\\Facultadd\\Programacion III\\MedicosApp\\MedicosApp\\Program.cs",
+              "RelativeToolTip": "MedicosApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T17:54:24.923Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Medico.cs",
+              "DocumentMoniker": "C:\\Users\\Cuerv\\OneDrive\\Desktop\\Facultadd\\Programacion III\\MedicosApp\\MedicosApp\\Medico.cs",
+              "RelativeDocumentMoniker": "MedicosApp\\Medico.cs",
+              "ToolTip": "C:\\Users\\Cuerv\\OneDrive\\Desktop\\Facultadd\\Programacion III\\MedicosApp\\MedicosApp\\Medico.cs",
+              "RelativeToolTip": "MedicosApp\\Medico.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T17:54:20.59Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FormAlta.cs",
+              "DocumentMoniker": "C:\\Users\\Cuerv\\OneDrive\\Desktop\\Facultadd\\Programacion III\\MedicosApp\\MedicosApp\\FormAlta.cs",
+              "RelativeDocumentMoniker": "MedicosApp\\FormAlta.cs",
+              "ToolTip": "C:\\Users\\Cuerv\\OneDrive\\Desktop\\Facultadd\\Programacion III\\MedicosApp\\MedicosApp\\FormAlta.cs",
+              "RelativeToolTip": "MedicosApp\\FormAlta.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAUwEgAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T17:50:35.226Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FormAD.cs",
+              "DocumentMoniker": "C:\\Users\\Cuerv\\OneDrive\\Desktop\\Facultadd\\Programacion III\\MedicosApp\\MedicosApp\\FormAD.cs",
+              "RelativeDocumentMoniker": "MedicosApp\\FormAD.cs",
+              "ToolTip": "C:\\Users\\Cuerv\\OneDrive\\Desktop\\Facultadd\\Programacion III\\MedicosApp\\MedicosApp\\FormAD.cs",
+              "RelativeToolTip": "MedicosApp\\FormAD.cs",
+              "ViewState": "AgIAAOYAAAAAAAAAAAAIwAwAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T17:50:11.894Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FormAD.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Cuerv\\OneDrive\\Desktop\\Facultadd\\Programacion III\\MedicosApp\\MedicosApp\\FormAD.cs",
+              "RelativeDocumentMoniker": "MedicosApp\\FormAD.cs",
+              "ToolTip": "C:\\Users\\Cuerv\\OneDrive\\Desktop\\Facultadd\\Programacion III\\MedicosApp\\MedicosApp\\FormAD.cs [Dise\u00F1o]",
+              "RelativeToolTip": "MedicosApp\\FormAD.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T17:45:43.807Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

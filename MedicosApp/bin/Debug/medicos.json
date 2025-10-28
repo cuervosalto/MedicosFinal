@@ -1,0 +1,72 @@
+[
+  {
+    "Dni": "456223412",
+    "Nombre": "Chat",
+    "Apellido": "GPT",
+    "Email": "chat@gmail.com",
+    "Especialidad": "Psiquiatría"
+  },
+  {
+    "Dni": "42331123",
+    "Nombre": "Juan",
+    "Apellido": "Salto",
+    "Email": "juan@gmail.com",
+    "Especialidad": "Pediatra"
+  },
+  {
+    "Dni": "Este sera mi cambio",
+    "Nombre": "cuervo",
+    "Apellido": "Saltos",
+    "Email": "medico123@gmail.com",
+    "Especialidad": "Cardiologo"
+  },
+  {
+    "Dni": null,
+    "Nombre": null,
+    "Apellido": null,
+    "Email": null,
+    "Especialidad": null
+  },
+  {
+    "Dni": null,
+    "Nombre": null,
+    "Apellido": null,
+    "Email": null,
+    "Especialidad": null
+  },
+  {
+    "Dni": null,
+    "Nombre": null,
+    "Apellido": null,
+    "Email": null,
+    "Especialidad": null
+  },
+  {
+    "Dni": null,
+    "Nombre": null,
+    "Apellido": null,
+    "Email": null,
+    "Especialidad": null
+  },
+  {
+    "Dni": null,
+    "Nombre": null,
+    "Apellido": null,
+    "Email": null,
+    "Especialidad": null
+  },
+  {
+    "Dni": " ",
+    "Nombre": " ",
+    "Apellido": " ",
+    "Email": " ",
+    "Especialidad": " "
+  },
+  {
+    "Dni": "456223412",
+    "Nombre": "Chat",
+    "Apellido": "GPT",
+    "Email": "chat@gmail.com",
+    "Especialidad": "Psiquiatría"
+  }
+]
